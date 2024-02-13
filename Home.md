@@ -16,5 +16,7 @@ auf diese Weise können auch Playlisten für Dias-Show's erstellt werden, Liste 
 wichtig:
 die Funktion muss aktiviert werden, um von vornherein das "Überladen"-Argument zu umschiffen
 nach Änderung der Einstellung das Plugin neu starten... 
+![dateilisten](https://github.com/fs-plugins/PictureCenterFS/assets/24637469/25e98c92-fa7e-4b4a-8613-75a9f3682293)
+
 
 
